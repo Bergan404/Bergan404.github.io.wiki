@@ -1,1 +1,2 @@
-Skills - https://devicon.dev/
+Skills Logos - https://devicon.dev/
+Icons - https://fontawesome.com/
